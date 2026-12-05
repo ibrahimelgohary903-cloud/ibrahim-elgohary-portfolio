@@ -1,14 +1,1 @@
-{
-  "v": 1,
-  "markets": {
-    "gulf": {
-      "patch": {
-        "rixos": {
-          "imgs": {
-            "8": "media/crop1-85ytum.webp"
-          }
-        }
-      }
-    }
-  }
-}
+{"v": 1}
