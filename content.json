@@ -8,7 +8,8 @@
   "theme": {
     "--org": "#ff7a3d",
     "--glass": "rgba(255,255,255,0)",
-    "--vio": "#7b5cff"
+    "--vio": "#7b5cff",
+    "--glows": "1"
   },
   "ui": {
     "zoom": 0.8,
