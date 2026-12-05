@@ -19,7 +19,46 @@
     "hero.sub": "Senior Graphic Designer "
   },
   "partners": {
-    "hidden": []
+    "hidden": [],
+    "order": [
+      "Metr w Rob3",
+      "Al Radaei",
+      "Ihkam",
+      "Tam Dental",
+      "Azul Diving Club",
+      "Rixos Obhur Jeddah",
+      "Ghassan Anbar & Partners",
+      "Solar Clinics",
+      "Dr. Alya Filfilan",
+      "After Six Cafe",
+      "CIS",
+      "Tkamul",
+      "Keys to Wealth",
+      "The View",
+      "Mrooj Real Estate",
+      "Cloud Care",
+      "Dr. Rami",
+      "Estabraq Clinics",
+      "Stagtech",
+      "Emaar Alarkan",
+      "Rukn Al Ruwwad",
+      "Ibsar Specialist Center",
+      "Dobi",
+      "CAVA",
+      "Ura Sushi",
+      "The Crepe Company",
+      "Kemi",
+      "The Bun",
+      "Ezz Al Sham",
+      "Fit Food",
+      "Creative Agency",
+      "Half Milion"
+    ],
+    "patch": {
+      "Ghassan Anbar & Partners": {
+        "n": "Ghassan Anbar"
+      }
+    }
   },
   "media": {
     "logo": "media/generated-image-september-29-2025-1-12am-4vjgmj.webp"
