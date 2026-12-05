@@ -6,7 +6,6 @@
     }
   },
   "theme": {
-    "--blue": "#2aa8ff",
     "--org": "#ff7a3d",
     "--glass": "rgba(255,255,255,0)",
     "--vio": "#7b5cff"
@@ -22,6 +21,6 @@
     "hidden": []
   },
   "media": {
-    "logo": "media/generated-image-september-29-2025-1-12am-3i861a.webp"
+    "logo": "media/generated-image-september-29-2025-1-12am-4vjgmj.webp"
   }
 }
