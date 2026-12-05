@@ -4,5 +4,24 @@
     "gulf": {
       "hidden": []
     }
+  },
+  "theme": {
+    "--blue": "#2aa8ff",
+    "--org": "#ff7a3d",
+    "--glass": "rgba(255,255,255,0)",
+    "--vio": "#7b5cff"
+  },
+  "ui": {
+    "zoom": 0.8,
+    "logoMode": "badge"
+  },
+  "text": {
+    "hero.sub": "Senior Graphic Designer "
+  },
+  "partners": {
+    "hidden": []
+  },
+  "media": {
+    "logo": "media/generated-image-september-29-2025-1-12am-3i861a.webp"
   }
 }
