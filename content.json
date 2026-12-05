@@ -1,1 +1,10 @@
-{"v": 1}
+{
+  "v": 1,
+  "markets": {
+    "gulf": {
+      "hidden": [
+        "stagtech"
+      ]
+    }
+  }
+}
