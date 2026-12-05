@@ -2,9 +2,7 @@
   "v": 1,
   "markets": {
     "gulf": {
-      "hidden": [
-        "rixos"
-      ]
+      "hidden": []
     }
   }
 }
