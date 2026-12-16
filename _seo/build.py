@@ -4,7 +4,7 @@ ROOT = pathlib.Path('/home/sandbox/portfolio')
 BLOG = ROOT/'blog'
 TEMPLATE = (BLOG/'menu-design-mistakes.html').read_text()
 
-def build(slug, title, desc, eyebrow, h1, lede, body_html, related, words_label):
+def build(slug, title, desc, eyebrow, h1, lede, body_html, related, words_label, date="2026-12-14"):
     url = f'https://ibrahimelgohary.com/blog/{slug}.html'
     t = TEMPLATE
     # head replacements
@@ -16,7 +16,7 @@ def build(slug, title, desc, eyebrow, h1, lede, body_html, related, words_label)
     # json-ld
     ld = {
         "@context":"https://schema.org","@type":"BlogPosting","headline":title,"description":desc,
-        "datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"en","url":url,
+        "datePublished":date,"dateModified":date,"inLanguage":"en","url":url,
         "mainEntityOfPage":{"@type":"WebPage","@id":url},
         "image":"https://ibrahimelgohary.com/og-image.jpg",
         "author":{"@type":"Person","name":"Ibrahim Elgohary","jobTitle":"Senior Graphic Designer","url":"https://ibrahimelgohary.com/",
