@@ -21,7 +21,9 @@
     "logoMode": "badge"
   },
   "text": {
-    "hero.sub": "Senior Graphic Designer "
+    "hero.sub": "Senior Graphic Designer ",
+    "hero.hint": "Drag to reveal",
+    "about.edu": "Bachelor of Biotechnology, 2018 to 2022\nFaculty of Fisheries and Aquaculture Science, University of Kafr El Sheikh"
   },
   "partners": {
     "hidden": [],
